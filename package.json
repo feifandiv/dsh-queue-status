@@ -1,0 +1,60 @@
+{
+  "name": "@fanfan4589/dsh-queue-status",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Gateway queue status pill for DeepSeek Harness: a live indicator under the message composer showing whether the local model-gateway queue proxy is idle, generating, queuing, or unreachable, with a click-through stats panel. · 网关队列状态胶囊：在输入框下方实时显示本地队列代理的空闲/生成中/排队中/未运行状态，点开可看占槽与排队详情。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "README.zh.md",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "feifandiv",
+  "homepage": "https://github.com/feifandiv/dsh-queue-status#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feifandiv/dsh-queue-status.git"
+  },
+  "bugs": {
+    "url": "https://github.com/feifandiv/dsh-queue-status/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "queue",
+    "gateway",
+    "status",
+    "proxy"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.1"
+  }
+}

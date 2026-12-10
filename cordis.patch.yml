@@ -1,0 +1,4 @@
+- insert:
+    - id: queue-status
+      name: '@fanfan4589/dsh-queue-status'
+      config: {}

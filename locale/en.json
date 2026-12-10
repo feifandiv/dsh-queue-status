@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gateway queue status",
+    "description": "Shows a live status pill under the message composer: green Idle when all local queue-proxy slots are free, blue Generating n/3 while responses stream, yellow Queuing n (with a high-priority split) when requests are waiting for a slot, and red Proxy offline when http://127.0.0.1:8788 cannot be reached. Click the pill for slots in use, both queue depths, total requests, automatic retries, upstream 429 count, average wait, and a link to the full status page. Data is read from the local queue proxy's /__proxy/stats endpoint once per second and is never sent anywhere else. The queue engine itself (concurrency cap, retries, Codex priority) lives in the proxy, not in this plugin; the plugin only displays it. When the proxy is unreachable the pill stays visible in red so you know queuing protection is off."
+  }
+}
